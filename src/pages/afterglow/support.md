@@ -61,7 +61,7 @@ In a folder, ⌘F searches.
 
 ## Contact
 
-Questions, problems or feedback: **[YOUR APP EMAIL ADDRESS]**
+Questions, problems or feedback: **Shamthosh.Developer@outlook.com**
 
 ## Open-source components
 
@@ -81,7 +81,7 @@ These come from the [FFmpegBuild](https://github.com/superuser404notfound/FFmpeg
 
 FFmpeg is built as LGPL only (without the GPL or version 3 options), and FFmpeg and libzvbi are used under the [GNU Lesser General Public License, version 2.1](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html). They are linked as separate dynamic frameworks.
 
-**Source code on request:** if you would like the source code or build scripts for these components, as used in Afterglow, email me at [YOUR APP EMAIL ADDRESS] and I will send them to you.
+**Source code on request:** if you would like the source code or build scripts for these components, as used in Afterglow, email me at Shamthosh.Developer@outlook.com and I will send them to you.
 
 ### Shaders
 

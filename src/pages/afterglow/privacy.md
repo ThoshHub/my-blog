@@ -45,4 +45,4 @@ If this policy changes, the new version will be published at this address with a
 
 ## Contact
 
-Questions about this policy: **[YOUR APP EMAIL ADDRESS]**
+Questions about this policy: **Shamthosh.Developer@outlook.com**
