@@ -1,0 +1,60 @@
+---
+// Plain page layout for the Afterglow app pages (/afterglow/*).
+// Reuses the site's header, footer and the same prose styling as blog posts.
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+
+const { frontmatter } = Astro.props;
+const { title, description, updated } = frontmatter;
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead title={title} description={description} />
+		<style>
+			.title {
+				margin: 0 0 2.5em;
+			}
+			.title h1 {
+				margin: 0 0 0.35em;
+				font-size: 1.6rem;
+			}
+			.date {
+				color: var(--muted);
+				font-size: 0.85rem;
+				line-height: 1.5;
+			}
+			.prose {
+				line-height: 1.7;
+			}
+			.prose :global(h1),
+			.prose :global(h2),
+			.prose :global(h3) {
+				margin-top: 2em;
+			}
+			.prose :global(a) {
+				text-decoration: underline;
+				text-decoration-color: var(--muted);
+				text-underline-offset: 2px;
+			}
+		</style>
+	</head>
+
+	<body>
+		<Header />
+		<main>
+			<article>
+				<div class="title">
+					<h1>{title}</h1>
+					{updated && <div class="date">Last updated {updated}</div>}
+				</div>
+				<div class="prose">
+					<slot />
+				</div>
+			</article>
+		</main>
+		<Footer />
+	</body>
+</html>
